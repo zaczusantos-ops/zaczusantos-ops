@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="Deep Space Observatory Footer — Isaac Santos">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070B16"/>
+      <stop offset="50%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="waveLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.15"/>
+      <stop offset="35%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="65%" stop-color="#818CF8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.25"/>
+    </linearGradient>
+    <clipPath id="fframe">
+      <rect x="0" y="0" width="1200" height="104" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fframe)">
+    <rect width="1200" height="104" fill="url(#fbg)"/>
+    <path d="M 0 28 Q 300 4 600 28 T 1200 24" fill="none" stroke="url(#waveLine)" stroke-width="1.5"/>
+    <path d="M 0 82 Q 360 98 720 76 T 1200 84" fill="none" stroke="#818CF8" stroke-opacity="0.2" stroke-width="1"/>
+
+    <g fill="#E2E8F0">
+      <circle cx="96" cy="54" r="1.4" opacity="0.6"/>
+      <circle cx="178" cy="36" r="1.0" opacity="0.4"/>
+      <circle cx="1018" cy="40" r="1.5" opacity="0.65"/>
+      <circle cx="1112" cy="60" r="1.2" opacity="0.5"/>
+    </g>
+
+    <text x="600" y="54" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="500" letter-spacing="0.8" fill="#E2E8F0">PER ASPERA AD ASTRA  ·  zaczusantos-ops.github.io</text>
+    <text x="600" y="77" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94A3B8">Isaac Santos · Fortaleza, Ceará, Brazil · Astronomy, Physics &amp; Open Scientific Tools</text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="102.5" rx="13.25" fill="none" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1.5"/>
+  </g>
+</svg>
